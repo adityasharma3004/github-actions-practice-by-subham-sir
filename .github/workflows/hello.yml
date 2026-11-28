@@ -1,0 +1,11 @@
+name: Hello
+on:
+  workflow_dispatch: 
+
+jobs: 
+  say-hello-job:
+    runs-on: ubuntu-latest  
+    # creates an ephemeral container with ubuntu running
+    steps:
+      - name: Say hello to every one
+        run: echo "Hello Dosto"    
