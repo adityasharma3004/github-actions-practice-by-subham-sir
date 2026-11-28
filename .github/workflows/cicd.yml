@@ -13,6 +13,7 @@ jobs:
 
   
   build:
+    needs: code
     runs-on: ubuntu-latest
     steps:  
       - name: Build using docker
@@ -21,11 +22,13 @@ jobs:
 
 
   test:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: Running test  code
         run: echo "testing  the app"
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: deploying on the machine
