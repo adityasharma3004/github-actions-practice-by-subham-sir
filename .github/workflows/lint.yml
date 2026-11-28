@@ -12,7 +12,7 @@ jobs:
     steps:
       # this step will automatically  clone the code of current branch into the runner
       - name: Checkout/Clone the code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
       # this step will install the linting tool
       - name: install linter
         run: pip install ruff
